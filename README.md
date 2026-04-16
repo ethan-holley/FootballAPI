@@ -27,13 +27,15 @@ The API supports player lookup, filtering by position and year, and aggregation 
 ---
 
 ## Project Structure
+```text
 FootballAPI/
 │
 ├── data/
-│ └── players.json
+│   └── players.json
 │
 ├── main.py
 └── README.md
+```
 
 ---
 
@@ -43,30 +45,43 @@ FootballAPI/
 ```bash
 git clone https://github.com/ethan-holley/FootballAPI.git
 cd FootballAPI
+```
 
 ### 2. Install dependencies
+```bash
 pip install fastapi uvicorn
+```
 
 ### 3. Start the server
+```bash
 python3 -m uvicorn main:app --reload
+```
 
 ### 4. Open in browser
-API Docs: http://127.0.0.1:8000/docs
-Homepage: http://127.0.0.1:8000/
+- API Docs: http://127.0.0.1:8000/docs
+- Homepage: http://127.0.0.1:8000/
 
-## Example Endpoints:
-Endpoint	Description
-/players	Get all players
-/players?position=QB	Filter by position
-/players?year=2024	Filter by year
-/players/{name}	Get player details
-/players/{name}/{year}	Get player stats for a year
-/positions	List all positions
-/totals/{position}	Get totals by position
-/totals/{position}?year=2024	Totals filtered by year
+---
+
+## Example Endpoints
+
+| Endpoint | Description |
+|----------|-------------|
+| /players | Get all players |
+| /players?position=QB | Filter by position |
+| /players?year=2024 | Filter by year |
+| /players/{name} | Get player details |
+| /players/{name}/{year} | Get player stats for a year |
+| /positions | List all positions |
+| /totals/{position} | Get totals by position |
+| /totals/{position}?year=2024 | Totals filtered by year |
+
+---
 
 ## Sample Response
-/totals/QB?year=2024
+
+### /totals/QB?year=2024
+```json
 {
   "position": "QB",
   "year": "2024",
@@ -83,11 +98,16 @@ Endpoint	Description
     "rTD": 5
   }
 }
+```
+
+---
 
 ## Notes
-This project uses synthetic data for demonstration purposes.
-Inspired by real-world sports analytics workflows.
-Focused on backend API design, filtering logic, and aggregation.
+- This project uses synthetic data for demonstration purposes.
+- Inspired by real-world sports analytics workflows.
+- Focused on backend API design, filtering logic, and aggregation.
+
+---
 
 ## Author
 Ethan Holley
