@@ -1,0 +1,93 @@
+{
+  "Noah Fifita": {
+    "name": "Noah Fifita",
+    "position": "QB",
+    "stats": [
+      {"YR": "2023", "G": 10, "GS": 8, "COMP": 180, "ATT": 290, "pYDS": 2100, "pTD": 18, "pINT": 6, "rATT": 40, "rYDS": 120, "rTD": 2},
+      {"YR": "2024", "G": 12, "GS": 12, "COMP": 250, "ATT": 375, "pYDS": 2900, "pTD": 24, "pINT": 8, "rATT": 60, "rYDS": 180, "rTD": 3}
+    ]
+  },
+
+  "Braedyn Locke": {
+    "name": "Braedyn Locke",
+    "position": "QB",
+    "stats": [
+      {"YR": "2024", "G": 11, "GS": 9, "COMP": 210, "ATT": 330, "pYDS": 2600, "pTD": 20, "pINT": 7, "rATT": 50, "rYDS": 140, "rTD": 2}
+    ]
+  },
+
+  "Ismail Mahdi": {
+    "name": "Ismail Mahdi",
+    "position": "RB",
+    "stats": [
+      {"YR": "2023", "G": 11, "GS": 6, "rATT": 150, "rYDS": 820, "rTD": 7, "REC": 20, "TAR": 28, "cYDS": 180, "cTD": 1},
+      {"YR": "2024", "G": 12, "GS": 10, "rATT": 190, "rYDS": 1050, "rTD": 10, "REC": 30, "TAR": 40, "cYDS": 260, "cTD": 2}
+    ]
+  },
+
+  "Kedrick Reescano": {
+    "name": "Kedrick Reescano",
+    "position": "RB",
+    "stats": [
+      {"YR": "2024", "G": 12, "GS": 8, "rATT": 170, "rYDS": 920, "rTD": 8, "REC": 25, "TAR": 35, "cYDS": 210, "cTD": 1}
+    ]
+  },
+
+  "Jeremiah Patterson": {
+    "name": "Jeremiah Patterson",
+    "position": "WR",
+    "stats": [
+      {"YR": "2023", "G": 10, "GS": 7, "REC": 45, "TAR": 70, "cYDS": 650, "cTD": 5},
+      {"YR": "2024", "G": 12, "GS": 11, "REC": 70, "TAR": 105, "cYDS": 980, "cTD": 8}
+    ]
+  },
+
+  "Kris Hutson": {
+    "name": "Kris Hutson",
+    "position": "WR",
+    "stats": [
+      {"YR": "2024", "G": 11, "GS": 9, "REC": 60, "TAR": 90, "cYDS": 850, "cTD": 6}
+    ]
+  },
+
+  "Sam Olson": {
+    "name": "Sam Olson",
+    "position": "TE",
+    "stats": [
+      {"YR": "2024", "G": 12, "GS": 10, "REC": 35, "TAR": 50, "cYDS": 420, "cTD": 4}
+    ]
+  },
+
+  "Max Harris": {
+    "name": "Max Harris",
+    "position": "LB",
+    "stats": [
+      {"YR": "2023", "G": 11, "GS": 10, "SOLO": 60, "ASST": 30, "TFL": 8, "SCK": 3, "INT": 1},
+      {"YR": "2024", "G": 12, "GS": 12, "SOLO": 75, "ASST": 35, "TFL": 10, "SCK": 4, "INT": 2}
+    ]
+  },
+
+  "Treydan Stukes": {
+    "name": "Treydan Stukes",
+    "position": "SAF",
+    "stats": [
+      {"YR": "2024", "G": 12, "GS": 11, "SOLO": 68, "ASST": 28, "TFL": 6, "INT": 3}
+    ]
+  },
+
+  "Michael Dansby": {
+    "name": "Michael Dansby",
+    "position": "CB",
+    "stats": [
+      {"YR": "2024", "G": 12, "GS": 12, "SOLO": 55, "ASST": 20, "PBU": 12, "INT": 4}
+    ]
+  },
+
+  "Chubba Ma'ae": {
+    "name": "Chubba Ma'ae",
+    "position": "DL",
+    "stats": [
+      {"YR": "2024", "G": 12, "GS": 12, "SOLO": 50, "ASST": 25, "TFL": 12, "SCK": 6}
+    ]
+  }
+}
